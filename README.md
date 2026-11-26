@@ -56,17 +56,21 @@ The dataset files ("train.csv" and "test.csv") are loaded separately in Google C
 
 ⚙️ Project Workflow
 
-1. Data loading and inspection
-2. Data cleaning and preprocessing
-3. Exploratory Data Analysis (EDA)
-4. Categorical encoding and numerical scaling
-5. Training and validation split
-6. Machine Learning model implementation
-7. Model comparison and selection
-8. Final testing and evaluation
-9. Feature selection using Mutual Information
-10. Dimensionality reduction using PCA
-11. Unsupervised learning and clustering
+```mermaid
+flowchart TD
+    A["Airline Passenger Dataset"] --> B["Data Loading"]
+    B --> C["Data Cleaning"]
+    C --> D["Exploratory Data Analysis"]
+    D --> E["Data Preprocessing"]
+    E --> F["Feature Selection"]
+    F --> G["Train and Validation Split"]
+    G --> H["12 Machine Learning Models"]
+    H --> I["Model Comparison"]
+    I --> J["Best Model Selection"]
+    J --> K["Final Test Evaluation"]
+    K --> L["PCA and Clustering Analysis"]
+    L --> M["Final Results and Conclusion"]
+```
 
 🤖 Machine Learning Algorithms Implemented
 
