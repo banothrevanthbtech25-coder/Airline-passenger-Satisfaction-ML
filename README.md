@@ -3,26 +3,24 @@
 Machine Learning Comparative Study | B.Tech Artificial Intelligence & Data Science
 
 "Python" (https://img.shields.io/badge/Python-3.x-blue)
-"Machine Learning" (https://img.shields.io/badge/Domain-Machine%20Learning-orange)
-"Google Colab" (https://img.shields.io/badge/Platform-Google%20Colab-yellow)
+"Machine Learning" (https://img.shields.io/badge/Domain-Machine_Learning-orange)
+"Platform" (https://img.shields.io/badge/Platform-Google_Colab-yellow)
 "Status" (https://img.shields.io/badge/Status-Completed-success)
 
 📌 Project Overview
 
-This project uses Machine Learning techniques to predict airline passenger satisfaction based on passenger demographics, travel information, flight details and onboard service ratings.
+This project applies Machine Learning techniques to predict airline passenger satisfaction using passenger demographics, travel information, flight details, and onboard service ratings.
 
-The objective is to compare multiple Machine Learning algorithms, evaluate their performance and identify the most effective classification model.
-
-The project demonstrates a complete Pattern Recognition and Machine Learning workflow, from data preprocessing to model evaluation and unsupervised learning.
+The objective is to compare multiple classification algorithms, evaluate their performance, and identify the best-performing model.
 
 🎯 Project Objectives
 
 - Analyze airline passenger satisfaction data.
 - Perform data cleaning and preprocessing.
-- Explore relationships between passenger characteristics and satisfaction.
-- Implement and compare multiple Machine Learning algorithms.
-- Evaluate models using standard performance metrics.
-- Identify important features influencing passenger satisfaction.
+- Conduct Exploratory Data Analysis (EDA).
+- Implement and compare classification algorithms.
+- Evaluate model performance using standard metrics.
+- Identify important features influencing satisfaction.
 - Apply dimensionality reduction and clustering techniques.
 
 📊 Dataset Information
@@ -36,115 +34,93 @@ Total| 129,880| 25
 
 Target variable: "satisfaction"
 
-Two classes:
+Classes:
 
 - Satisfied
 - Neutral or dissatisfied
 
-The dataset includes:
+The dataset contains passenger demographics, customer type, travel class, flight distance, service ratings, and flight delays.
 
-- Passenger demographics
-- Customer type
-- Type of travel
-- Travel class
-- Flight distance
-- Inflight service ratings
-- Departure and arrival delays
-- Passenger satisfaction
+Dataset files are not included in this repository. Refer to the notebook for dataset loading instructions.
 
-The dataset files ("train.csv" and "test.csv") are loaded separately in Google Colab and are not included in this repository.
-
-⚙️ Project Workflow
+##⚙️ Project Workflow
 
 ```mermaid
+```
 flowchart TD
-    A["Airline Passenger Dataset"] --> B["Data Loading"]
-    B --> C["Data Cleaning"]
-    C --> D["Exploratory Data Analysis"]
-    D --> E["Data Preprocessing"]
-    E --> F["Feature Selection"]
-    F --> G["Train and Validation Split"]
-    G --> H["12 Machine Learning Models"]
-    H --> I["Model Comparison"]
-    I --> J["Best Model Selection"]
-    J --> K["Final Test Evaluation"]
-    K --> L["PCA and Clustering Analysis"]
-    L --> M["Final Results and Conclusion"]
+A[Dataset] --> B[Data Cleaning]
+B --> C[Exploratory Data Analysis]
+C --> D[Preprocessing]
+D --> E[Feature Selection]
+E --> F[Train and Validation Split]
+F --> G[Model Training]
+G --> H[Model Comparison]
+H --> I[Best Model Selection]
+I --> J[Final Test Evaluation]
+J --> K[PCA and Clustering]
+K --> L[Conclusion]
 ```
 
-🤖 Machine Learning Algorithms Implemented
+##🤖 Machine Learning Algorithms
 
-The notebook compares 12 classification configurations:
+The notebook evaluates 12 classification configurations:
 
-No.| Algorithm
-1| Logistic Regression
-2| Decision Tree – Gini
-3| Decision Tree – Entropy
-4| Random Forest
-5| Gaussian Naive Bayes
-6| Support Vector Machine (RBF)
-7| K-Nearest Neighbors
-8| Gradient Boosting
-9| HistGradientBoosting
-10| Perceptron
-11| Multi-Layer Perceptron (MLP)
-12| XGBoost
+1. Logistic Regression
+2. Decision Tree - Gini
+3. Decision Tree - Entropy
+4. Random Forest
+5. Gaussian Naive Bayes
+6. Support Vector Machine (RBF)
+7. K-Nearest Neighbors
+8. Gradient Boosting
+9. HistGradientBoosting
+10. Perceptron
+11. Multi-Layer Perceptron
+12. XGBoost
 
-Additional techniques:
+Additional Techniques
 
 - Principal Component Analysis (PCA)
 - K-Means Clustering
 - Gaussian Mixture Model (GMM)
 - DBSCAN
-- Mutual Information-based Feature Selection
+- Mutual Information Feature Selection
 
 🏆 Model Performance
 
-HistGradientBoosting achieved the highest validation F1-score among the evaluated classifiers and was selected for final testing.
+Best-performing model: HistGradientBoosting Classifier
 
-Final Test Results
-
-Evaluation Metric| Score
+Evaluation Metric| Test Score
 Accuracy| 96.41%
 Precision| 97.52%
 Recall| 94.21%
 F1-Score| 95.84%
 ROC-AUC| 99.52%
 
-Best Performing Model: HistGradientBoosting Classifier
-
-The model was refitted on the complete training dataset and evaluated on the separate test dataset.
-
-Cross-Validation
-
 The selected model achieved a mean F1-score of 0.9504 ± 0.0009 using 3-fold stratified cross-validation on a reproducible training subset.
 
 🔍 Feature Analysis
 
-Mutual Information analysis identified the following leading features:
+The leading features identified through Mutual Information analysis include:
 
 1. Online boarding
-2. Inflight wifi service
+2. Inflight Wi-Fi service
 3. Class
 4. Type of Travel
 5. Inflight entertainment
 6. Seat comfort
 
-These features showed strong information relationships with passenger satisfaction in the analysis.
-
 📈 Evaluation Techniques
-
-The project uses:
 
 - Accuracy
 - Precision
 - Recall
-- F1-score
+- F1-Score
 - ROC-AUC
 - Confusion Matrix
 - Classification Report
 - Cross-validation
-- Silhouette Score for clustering analysis
+- Silhouette Score
 
 🛠️ Technologies Used
 
@@ -157,34 +133,28 @@ The project uses:
 - Scikit-learn
 - XGBoost
 
-🚀 How to Run the Project
+🚀 How to Run
 
-1. Open the Jupyter Notebook in this repository.
-2. Click Open in Colab or download the notebook.
-3. Upload the ZIP file containing "train.csv" and "test.csv" when prompted, or use the notebook's dataset download fallback.
-4. Run the notebook cells sequentially.
-5. Review the visualizations, model comparisons and final evaluation results.
+1. Clone or download this repository.
+2. Open the Jupyter Notebook in Google Colab or Jupyter.
+3. Upload the required "train.csv" and "test.csv" dataset files as instructed in the notebook.
+4. Install the dependencies listed in "requirements.txt".
+5. Execute the notebook cells sequentially.
+6. Explore the visualizations, model comparisons, and final evaluation results.
 
 💡 Conclusion
 
-This project demonstrates how Machine Learning can be applied to understand and predict airline passenger satisfaction.
+This project demonstrates the application of Machine Learning in predicting airline passenger satisfaction.
 
 Among the evaluated classification models, HistGradientBoosting achieved the strongest validation performance and delivered 96.41% accuracy on the separate test dataset.
 
-The analysis also highlights the importance of online boarding, inflight Wi-Fi, travel class and other service-related factors in predicting passenger satisfaction.
+The analysis also highlights the importance of online boarding, inflight Wi-Fi, travel class, and other service-related factors in understanding passenger satisfaction.
 
-The project provides a practical example of applying Pattern Recognition and Machine Learning concepts to a real-world transportation problem.
+🎓 Academic Information
 
-👨‍🎓 Academic Information
-
-Programme: B.Tech Artificial Intelligence & Data Science
-
-Course: Pattern Recognition and Machine Learning
-
-Project: Airline Passenger Satisfaction Prediction
-
-Platform: Google Colab
+- Programme: B.Tech Artificial Intelligence & Data Science
+- Course: Pattern Recognition and Machine Learning
+- Project: Airline Passenger Satisfaction Prediction
+- Platform: Google Colab
 
 ---
-
-⭐ If you find this project useful, consider giving this repository a star!
